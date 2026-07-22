@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or code, please cite the paper and the dataset."
+title: "MaceralDINO: a reproducible benchmark for coal maceral group segmentation"
+authors:
+  - family-names: Kant
+    given-names: Chiranjivi
+    affiliation: "National Institute of Technology Jamshedpur"
+  - family-names: Suman
+    given-names: Rajiv Ranjan
+    affiliation: "National Institute of Technology Jamshedpur"
+version: "1.0.0"
+date-released: "2026-07-23"
+license: MIT
+repository-code: "https://github.com/Chiranjivikant0/DinoMaceral"
+references:
+  - type: data
+    title: "A coal maceral dataset with corresponding labels"
+    authors:
+      - family-names: Wang
+        given-names: Qingfeng
+    doi: "10.17632/mnh5hhg7r2.1"
+    year: 2024

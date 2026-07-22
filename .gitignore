@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+analysis*/
+*.pt
+*.pth
+prepared/images/
+prepared/masks/
+.DS_Store
+.ipynb_checkpoints/
